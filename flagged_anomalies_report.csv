@@ -1,0 +1,4 @@
+Transaction_ID,Date,Department,Vendor,Amount_INR,Approved_By,Z_Score
+TXN-1050,2026-01-26,HR,Local Travel Co,245000.0,Director_C,11.163301316468058
+TXN-1180,2026-04-01,Marketing,Deloitte Advisory,310000.0,Director_C,14.488265449094763
+TXN-1340,2026-06-20,Marketing,Meta Ads,195000.0,Director_C,8.6056365990629
